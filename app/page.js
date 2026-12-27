@@ -9,7 +9,9 @@ export default function Home() {
   const [error, setError] = useState("");
   const end = useRef(null);
 
-  useEffect(() => end.current?.scrollIntoView({ behavior: "smooth" }), [messages, busy]);
+useEffect(() => {
+  end.current?.scrollIntoView({ behavior: "smooth" });
+}, [messages, busy]);
 
   async function send(e) {
     e.preventDefault();
